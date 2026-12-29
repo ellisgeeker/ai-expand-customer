@@ -1,0 +1,17 @@
+{
+  "accounts": [
+    {
+      "handle": "example_account",
+      "region": "JP",
+      "timezone": "Asia/Tokyo",
+      "locale": "ja-JP",
+      "registeredAt": "2026-12-01",
+      "activeHours": [9, 23],
+      "dailyQuota": 2000,
+      "egressIp": "203.0.113.10",
+      "proxy": { "server": "http://203.0.113.10:8000", "username": "user", "password": "pass" }
+    }
+  ],
+  "guest": { "proxy": { "server": "http://203.0.113.20:8000" } },
+  "keywords": ["copy trading", "\"crypto affiliate\" lang:en"]
+}
